@@ -1,4 +1,4 @@
-Welcome to the Telecomm wiki!
+![](https://github.com/sanikaj/Telecomm/blob/master/src/resources/Screenshot%202021-07-20%20at%201.28.50%20PM.png)Welcome to the Telecomm wiki!
 Functions of the Customers UI
 
 1. Insert New Records into the Customers Table 
